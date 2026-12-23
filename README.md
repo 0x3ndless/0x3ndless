@@ -5,8 +5,8 @@ Full-stack TypeScript developer building web3 and web apps. I ship fast, win hac
 ## Highlights
 
 - 4x ETHGlobal hacker
-- [Altra]: [Your Crypto Wallet, Just an Email Away] ([demo]([https://altra-wallet.netlify.app/]) | [code]([https://github.com/0x3ndless/altra-embedded-wallet]))
-- [Aceden]: [one line on what it does] ([demo]([https://aceden.netlify.app/]) | [code]([https://github.com/0x3ndless/AceDen]))
+- **Altra**: [Your Crypto Wallet, Just an Email Away] ([demo]([https://altra-wallet.netlify.app/]) | [code]([https://github.com/0x3ndless/altra-embedded-wallet]))
+- **Aceden**: [one line on what it does] ([demo]([https://aceden.netlify.app/]) | [code]([https://github.com/0x3ndless/AceDen]))
 
 ## Building now
 
